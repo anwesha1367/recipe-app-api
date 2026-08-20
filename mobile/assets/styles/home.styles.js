@@ -57,6 +57,7 @@ export const homeStyles = StyleSheet.create({
     backgroundColor: "rgba(0,0,0,0.3)",
     justifyContent: "space-between",
     padding: 20,
+    zIndex: 10
   },
   featuredBadge: {
     backgroundColor: COLORS.primary,
@@ -64,6 +65,7 @@ export const homeStyles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 20,
     alignSelf: "flex-start",
+    zIndex:11
   },
   featuredBadgeText: {
     color: COLORS.white,
@@ -72,6 +74,7 @@ export const homeStyles = StyleSheet.create({
   },
   featuredContent: {
     justifyContent: "flex-end",
+    zIndex:11
   },
   featuredTitle: {
     fontSize: 24,
