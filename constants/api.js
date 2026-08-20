@@ -1,0 +1,1 @@
+export const API_URL = "https://recipe-app-api-thzg.onrender.com/api";
